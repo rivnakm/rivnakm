@@ -7,7 +7,7 @@ I'm Mike Rivnak, a Software Engineer at FactSet Research Systems, Graduate of We
 
 ## Update 🚨
 
-I've moved most of my main projects over to [Codeberg](https://codeberg.org/rivnakm) 🧊🏔️
+I've moved most of my main projects over to [Forgejo](https://forgejo.michaelrivnak.net/rivnakm)
 
 ## Technologies_
 
